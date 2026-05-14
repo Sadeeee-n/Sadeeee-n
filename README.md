@@ -1,4 +1,4 @@
-Hi, I'm Sadé Naidoo 👋
+# Hi, I'm Sadé Naidoo 👋
 
 🎓 BSc Information Technology (Software Engineering) — Cum Laude, Eduvos
 💻 Aspiring Cloud & Solutions Architect | AI & ML Enthusiast
