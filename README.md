@@ -1,16 +1,26 @@
-## Hi there 👋
+Hi, I'm Sadé Naidoo 👋
 
-<!--
-**Sadeeee-n/Sadeeee-n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BSc Information Technology (Software Engineering) — Cum Laude, Eduvos
+💻 Aspiring Cloud & Solutions Architect | AI & ML Enthusiast
+📍 Johannesburg, South Africa
 
-Here are some ideas to get you started:
+# About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a software engineering graduate who doesn't just want to build software — I want to build the infrastructure that the next generation of software runs on. My focus is cloud architecture, AI, and scalable systems design, and I'm driven by one question: how do we build things that last?
+Cum Laude graduate. Lifelong learner. Future architect.
+
+# Tech Stack
+Languages: Java · Python · C++ · JavaScript · HTML & CSS
+Databases: SQL · MongoDB · Neo4j · OracleDB
+Tools: Git & GitHub · IntelliJ IDEA · VS Code
+
+# What I'm Working On
+
+Exploring cloud platforms (AWS / Azure)
+Building ML projects to sharpen my applied AI skills
+Working toward cloud certification
+
+# Let's Connect
+
+LinkedIn - https://www.linkedin.com/in/sad%C3%A9-naidoo/
+GitHub - https://github.com/Sadeeee-n
