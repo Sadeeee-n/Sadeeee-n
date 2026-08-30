@@ -12,7 +12,7 @@ Cum Laude graduate. Lifelong learner. Future architect.
 # Tech Stack
 Languages: Java · Python · C++ · JavaScript · HTML & CSS
 Databases: SQL · MongoDB · Neo4j · OracleDB
-Tools: Git & GitHub · IntelliJ IDEA · VS Code
+Tools: Git & GitHub · IntelliJ IDEA · VS Code · Claude Code · Codex
 
 # What I'm Working On
 
