@@ -1,8 +1,6 @@
 # Hi, I'm Sadé Naidoo 👋
 
-🎓 BSc Information Technology (Software Engineering) — Cum Laude, Eduvos
-💻 Aspiring Cloud & Solutions Architect | AI & ML Enthusiast
-📍 Johannesburg, South Africa
+BSc IT (Software Engineering), Cum Laude | Building practical solutions across AI, machine learning and cloud.
 
 # About Me
 
